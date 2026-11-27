@@ -2696,6 +2696,50 @@ const PHOTOS = {
 }
 },
 "Rowan": {
+"spring": {
+"src": "photos/Rowan_spring.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_-_geograph.org.uk_-_6836616.jpg",
+"credit": "Bob Harvey, CC BY-SA 2.0",
+"season": "spring"
+},
+"summer": {
+"src": "photos/Rowan_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_on_Red_Square_-_Efremov,_Russia.jpg",
+"credit": "Юрий Д.К., CC BY 4.0",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Rowan_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sorbo_degli_Uccellatori_(Sorbus_aucuparia)_in_Autunno.jpg",
+"credit": "Alemarmotta, CC BY-SA 4.0",
+"season": "autumn"
+},
+"winter": {
+"src": "photos/Rowan_winter.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Red%26White%2B.JPG",
+"credit": "SKas, CC BY-SA 4.0",
+"season": "winter"
+},
+"flower": {
+"src": "photos/Rowan_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aucuparia_2.jpg",
+"credit": "Hladac, CC BY-SA 4.0"
+},
+"fruit": {
+"src": "photos/Rowan_fruit.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_2022_G1.jpg",
+"credit": "George Chernilevsky, CC BY-SA 4.0"
+},
+"bark": {
+"src": "photos/Rowan_bark.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_in_Araches-la-Frasse_(4).jpg",
+"credit": "Tournasol7, CC BY 4.0"
+},
+"plate": {
+"src": "photos/Rowan_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_Sorbus_aucuparia0.jpg",
+"credit": "Walter Müller, Public domain"
+},
 "leaf": {
 "src": "photos/Rowan_leaf.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:2020_year._Herbarium._Sorbus_aucuparia._img-036.jpg",
