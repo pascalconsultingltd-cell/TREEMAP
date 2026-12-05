@@ -1,7 +1,7 @@
 {
   "name": "Tree Map NW5",
   "short_name": "Tree Map",
-  "description": "Trees, foraging walks and seasons within 1 km of NW5 2TE",
+  "description": "Trees, foraging walks and seasons around NW5 2TE, Barcelona and Nice",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#fdf3d8",

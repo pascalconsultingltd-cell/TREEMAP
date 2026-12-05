@@ -2641,6 +2641,50 @@ const PHOTOS = {
 }
 },
 "Hornbeam": {
+"spring": {
+"src": "photos/Hornbeam_spring.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:20160421Carpinus_betulus.jpg",
+"credit": "AnRo0002, CC0",
+"season": "spring"
+},
+"summer": {
+"src": "photos/Hornbeam_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_%27Fastigiata%27_JPG1.jpg",
+"credit": "Jean-Pol GRANDMONT, CC BY 3.0",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Hornbeam_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:20131018Carpinus_betulus.jpg",
+"credit": "AnRo0002, CC0",
+"season": "autumn"
+},
+"winter": {
+"src": "photos/Hornbeam_winter.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_01.2025_(2).jpg",
+"credit": "DidierFy, CC BY-SA 4.0",
+"season": "winter"
+},
+"flower": {
+"src": "photos/Hornbeam_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_flower-002.jpg",
+"credit": "User:Amada44, CC BY-SA 3.0"
+},
+"fruit": {
+"src": "photos/Hornbeam_fruit.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_in_Aveyron_(10).jpg",
+"credit": "Tournasol7, CC BY 4.0"
+},
+"bark": {
+"src": "photos/Hornbeam_bark.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Hornbeam_bark._Carpinus_betulus_at_Chapeltoun,_North_Ayrshire.jpg",
+"credit": "Rosser1954, CC BY 4.0"
+},
+"plate": {
+"src": "photos/Hornbeam_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Illustration_Carpinus_betulus_1.jpg",
+"credit": "Public domain"
+},
 "mine1": {
 "src": "mine/Hornbeam_1_20261108.jpg",
 "date": "2026-11-08"
@@ -2666,6 +2710,50 @@ const PHOTOS = {
 }
 },
 "Alder": {
+"spring": {
+"src": "photos/Alder_winter.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_114166695.jpg",
+"credit": "Michel Langeveld, CC BY-SA 4.0",
+"season": "winter"
+},
+"summer": {
+"src": "photos/Alder_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_Z%C4%85bki.JPG",
+"credit": "Crusier, CC BY-SA 3.0",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Alder_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:(ms)_Alnus_glutinosa_8.jpg",
+"credit": "Hladac, CC BY-SA 4.0",
+"season": "autumn"
+},
+"winter": {
+"src": "photos/Alder_winter.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_114166695.jpg",
+"credit": "Michel Langeveld, CC BY-SA 4.0",
+"season": "winter"
+},
+"flower": {
+"src": "photos/Alder_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mannelijke_katjes_van_een_els_(Alnus)_03-03-2026._(actm.)_01.jpg",
+"credit": "Agnes Monkelbaan, CC BY-SA 4.0"
+},
+"fruit": {
+"src": "photos/Alder_fruit.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:ItalAlderFruit.jpg",
+"credit": "MPF, CC BY-SA 3.0"
+},
+"bark": {
+"src": "photos/Alder_bark.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_005.jpg",
+"credit": "Nikanos, CC BY-SA 2.5"
+},
+"plate": {
+"src": "photos/Alder_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alnus_cordata_142-8658.jpg",
+"credit": "M.S. del., J.N.Fitch lith., Public domain"
+},
 "mine1": {
 "src": "mine/Alder_1_20261108.jpg",
 "date": "2026-11-08"
@@ -2689,6 +2777,40 @@ const PHOTOS = {
 }
 },
 "Eucalyptus": {
+"spring": {
+"src": "photos/Eucalyptus_spring.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Cider_Gum_in_North_Beckton_District_Park_-_geograph.org.uk_-_3103952.jpg",
+"credit": "David Anstiss, CC BY-SA 2.0",
+"season": "spring"
+},
+"summer": {
+"src": "photos/Eucalyptus_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Gunnersbury_Park,_Eucalyptus_tree.jpg",
+"credit": "AndyScott, CC BY-SA 4.0",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Eucalyptus_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Gunnersbury_Park,_Eucalyptus_tree.jpg",
+"credit": "AndyScott, CC BY-SA 4.0",
+"season": "summer"
+},
+"winter": {
+"src": "photos/Eucalyptus_spring.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Cider_Gum_in_North_Beckton_District_Park_-_geograph.org.uk_-_3103952.jpg",
+"credit": "David Anstiss, CC BY-SA 2.0",
+"season": "spring"
+},
+"flower": {
+"src": "photos/Eucalyptus_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_gunni_flowers.jpg",
+"credit": "Wouter Hagens, Public domain"
+},
+"plate": {
+"src": "photos/Eucalyptus_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_gunnii_by_Rosa_Fiveash.jpg",
+"credit": "Rosa Catherine Fiveash, Public domain"
+},
 "leaf": {
 "src": "photos/Eucalyptus_leaf.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Eucalyptus_gunnii_Silver_Dollar_0zz.jpg",
@@ -2747,6 +2869,50 @@ const PHOTOS = {
 }
 },
 "Juneberry": {
+"spring": {
+"src": "photos/Juneberry_spring.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_%C5%9Awido%C5%9Bliwa_Lamarcka_2019-04-06_02.jpg",
+"credit": "Agnieszka Kwiecień, Nova, CC BY-SA 4.0",
+"season": "spring"
+},
+"summer": {
+"src": "photos/Juneberry_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_(101).jpg",
+"credit": "Florian76, Public domain",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Juneberry_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amerikaans_krentenboompje_herfst_(Amelanchier_lamarckii_fall).jpg",
+"credit": "Rasbak, CC BY-SA 3.0",
+"season": "autumn"
+},
+"winter": {
+"src": "photos/Juneberry_winter.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._3,_Kupfer-Felsenbirne,_Winter,_01.jpg",
+"credit": "Wilhelm Zimmerling PAR, CC BY-SA 4.0",
+"season": "winter"
+},
+"flower": {
+"src": "photos/Juneberry_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_flowers3.jpg",
+"credit": "Geaster, CC BY-SA 3.0"
+},
+"fruit": {
+"src": "photos/Juneberry_fruit.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_Lamarckii.JPG",
+"credit": "TraceyR, CC BY-SA 3.0"
+},
+"bark": {
+"src": "photos/Juneberry_bark.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_-_%C3%A9corce_du_tronc.jpg",
+"credit": "Eiku, CC BY-SA 3.0"
+},
+"plate": {
+"src": "photos/Juneberry_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Amelanchier_canadensis_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v14.jpg",
+"credit": "Jan Kops, Public domain"
+},
 "leaf": {
 "src": "photos/Juneberry_leaf.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Amelanchier_lamarckii_3zz.jpg",
@@ -2754,6 +2920,50 @@ const PHOTOS = {
 }
 },
 "Strawberry-tree": {
+"spring": {
+"src": "photos/Strawberry-tree_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_leaves_and_fruit.jpg",
+"credit": "Imnulls, CC0",
+"season": "summer"
+},
+"summer": {
+"src": "photos/Strawberry-tree_summer.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_leaves_and_fruit.jpg",
+"credit": "Imnulls, CC0",
+"season": "summer"
+},
+"autumn": {
+"src": "photos/Strawberry-tree_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_fruiting_in_Dunbar_1.jpg",
+"credit": "Flobbadob, CC BY-SA 4.0",
+"season": "autumn"
+},
+"winter": {
+"src": "photos/Strawberry-tree_autumn.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_fruiting_in_Dunbar_1.jpg",
+"credit": "Flobbadob, CC BY-SA 4.0",
+"season": "autumn"
+},
+"flower": {
+"src": "photos/Strawberry-tree_flower.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_(49106313853).jpg",
+"credit": "Umberto Ferrando, CC BY 2.0"
+},
+"fruit": {
+"src": "photos/Strawberry-tree_fruit.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Strawberry_tree_(Arbutus_unedo)_(22554902712).jpg",
+"credit": "Martin Cooper from Ipswich, UK, CC BY 2.0"
+},
+"bark": {
+"src": "photos/Strawberry-tree_bark.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:(MHNT)_Arbutus_unedo_(bark)_.jpg",
+"credit": "Didier Descouens, CC BY-SA 4.0"
+},
+"plate": {
+"src": "photos/Strawberry-tree_plate.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:21_Arbutus_unedo_par_Pierre-Joseph_Redout%C3%A9.jpeg",
+"credit": "Pierre-Joseph Redouté, Public domain"
+},
 "leaf": {
 "src": "photos/Strawberry-tree_leaf.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_(49106319813).jpg",
