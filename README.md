@@ -18,7 +18,7 @@ Three cities, switched with the London / Barcelone / Nice toggle (or `?city=bcn`
 - 🧭 Nearest tree of one species (arrow follows the compass), + for the next height up. 📏 Tallest of the trees shown.
 - 🔊 Sound: says each tree within 10 m, once, and opens its photos full screen, leaf first.
 - Phones: bottom sheet, 📍 location that follows you, long press on a tree or a legend row for one species.
-- Offline: `sw.js` keeps the three cities and all photos on the device (about 70 MB). Interface in FR or EN.
+- Offline: `sw.js` keeps the city you open and the photos of its trees on the device (London about 50 MB, Barcelona 35, Nice 16); another city is stored the first time you open it. Interface in FR or EN.
 
 ## Files
 - `index.html`: the whole app. Leaflet draws our own basemap from `basemap*.js` (no tile servers) and the trees on canvas.

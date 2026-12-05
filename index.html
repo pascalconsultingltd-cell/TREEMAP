@@ -177,13 +177,18 @@ const FR = { Orange: 'Oranger amer', 'Tipu tree': 'Tipuana', Jacaranda: 'Jacaran
   Quince: 'Cognassier', Myrtle: 'Myrte', 'Prickly pear': 'Figuier de Barbarie', 'Mastic tree': 'Lentisque', Laurustinus: 'Laurier-tin', Oleander: 'Laurier-rose', 'Rose of Sharon': 'Hibiscus', Sumac: 'Sumac',
   'Hop hornbeam': 'Charme-houblon', Firethorn: 'Buisson ardent', Buckthorn: 'Alaterne', Lilac: 'Lilas', Box: 'Buis', Polygala: 'Polygala', 'Shrubby germander': 'Germandrée arbustive', Buddleia: 'Buddleia',
   'Mock orange': 'Seringat', Plantain: 'Plantain', Dandelion: 'Pissenlit', Purslane: 'Pourpier', Nasturtium: 'Capucine', 'French scorzonera': 'Cousteline', 'Municipal tree': 'Arbre communal (espèce inconnue)' };
-const FR_GENUS = { Acacia: 'Acacia', Arbutus: 'Arbousier', Buddleja: 'Buddleia', Carpinus: 'Charme', Carya: 'Caryer', Cedrus: 'Cèdre', Ceanothus: 'Céanothe',
-  Cercis: 'Arbre de Judée', Chamaecyparis: 'Faux-cyprès', Clerodendrum: 'Clérodendron', Cordyline: 'Cordyline', Cornus: 'Cornouiller', Cotinus: 'Arbre à perruque',
-  Cotoneaster: 'Cotonéaster', Cytisus: 'Genêt', Davidia: 'Arbre aux mouchoirs', Eriobotrya: 'Néflier du Japon', Eucalyptus: 'Eucalyptus', Euonymus: 'Fusain',
-  Fagus: 'Hêtre', Ficus: 'Figuier', Fraxinus: 'Frêne', Hippophae: 'Argousier', Ilex: 'Houx', Juglans: 'Noyer', Juniperus: 'Genévrier', Laburnum: 'Cytise',
-  Larix: 'Mélèze', Laurus: 'Laurier', Ligustrum: 'Troène', Lythraceae: 'Lilas des Indes', Magnolia: 'Magnolia', Mespilus: 'Néflier', Morus: 'Mûrier', Nyssa: 'Nyssa',
-  Olea: 'Olivier', Paulownia: 'Paulownia', Photinia: 'Photinia', Pittosporum: 'Pittosporum', Pterocarya: 'Ptérocaryer', Pyrus: 'Poirier', Rhus: 'Sumac',
-  Syringa: 'Lilas', Tamarix: 'Tamaris', Taxus: 'If', Thuja: 'Thuya', Tilia: 'Tilleul', Yucca: 'Yucca', Zelkova: 'Zelkova' };
+const FR_GENUS = { Acacia: 'Acacia', Aesculus: 'Pavier', Aralia: 'Aralia', Araucaria: 'Araucaria', Arbutus: 'Arbousier', Bignoniaceae: 'Bignoniacée',
+  Broussonetia: 'Mûrier à papier', Buddleja: 'Buddleia', Camelina: 'Caméline', Camellia: 'Camélia', Cannabaceae: 'Cannabacée', Carpinus: 'Charme', Carya: 'Caryer',
+  Ceanothus: 'Céanothe', Cedrus: 'Cèdre', Celastraceae: 'Célastracée', Cercidiphyllum: 'Arbre au caramel', Cercis: 'Arbre de Judée', Chamaecyparis: 'Faux-cyprès',
+  Citrus: 'Agrume', Clerodendrum: 'Clérodendron', Cordyline: 'Cordyline', Cornus: 'Cornouiller', Cotinus: 'Arbre à perruque', Cotoneaster: 'Cotonéaster',
+  Cupressus: 'Cyprès', Cydonia: 'Cognassier', Cytisus: 'Genêt', Davidia: 'Arbre aux mouchoirs', Elaeagnus: 'Éléagne', Ericales: 'Éricale', Eriobotrya: 'Néflier du Japon',
+  Eucalyptus: 'Eucalyptus', Euonymus: 'Fusain', Exochorda: 'Arbre aux perles', Fabaceae: 'Légumineuse', Fagus: 'Hêtre', Ficus: 'Figuier', Fraxinus: 'Frêne',
+  Fremontodendron: 'Frémontia', Garryales: 'Garryale', Griselinia: 'Griselinia', Hedera: 'Lierre', Hesperocyparis: 'Cyprès', Hibiscus: 'Hibiscus', Hippophae: 'Argousier',
+  Ilex: 'Houx', Juglans: 'Noyer', Juniperus: 'Genévrier', Laburnum: 'Cytise', Larix: 'Mélèze', Laurus: 'Laurier', Ligustrum: 'Troène', Liquidambar: 'Liquidambar',
+  Lythraceae: 'Lilas des Indes', Magnolia: 'Magnolia', Mespilus: 'Néflier', Morus: 'Mûrier', Nothofagus: 'Hêtre austral', Nyssa: 'Nyssa', Olea: 'Olivier',
+  Paulownia: 'Paulownia', Photinia: 'Photinia', Picea: 'Épicéa', Pinales: 'Conifère', Pittosporum: 'Pittosporum', Pterocarya: 'Ptérocaryer', Pyracantha: 'Buisson ardent',
+  Pyrus: 'Poirier', Rhus: 'Sumac', Saxifragaceae: 'Saxifragacée', Sequoia: 'Séquoia', Sophora: 'Sophora', Styphnolobium: 'Sophora du Japon', Syringa: 'Lilas',
+  Tamarix: 'Tamaris', Taxus: 'If', Thuja: 'Thuya', Tilia: 'Tilleul', Unknown: 'Espèce inconnue', Viburnum: 'Viorne', Yucca: 'Yucca', Zelkova: 'Zelkova' };
 // Legend group: GLA name, except Turkish hazel split from common hazel, and some genera pulled out of "Other"
 const BY_GENUS = { Morus: 'Mulberry', Fagus: 'Beech', Pyrus: 'Pear', Ginkgo: 'Ginkgo', Juglans: 'Walnut', Ficus: 'Fig', Populus: 'Poplar', Quercus: 'Oak', Ilex: 'Holly', Eucalyptus: 'Eucalyptus',
   Olea: 'Olive', Eriobotrya: 'Loquat', Laurus: 'Bay', Celtis: 'Nettle Tree', Arbutus: 'Strawberry-tree', Amelanchier: 'Juneberry', Alnus: 'Alder', Carpinus: 'Hornbeam' };
@@ -918,7 +923,7 @@ if (CITY === 'nice') toast(_('Nice : la Ville ne publie pas les espèces. Les pl
 try { if (!localStorage.getItem('treemap.tips') && !location.hash) { localStorage.setItem('treemap.tips', '1'); showTips(); } } catch (e) {}
 // Short message at the bottom of the screen
 function toast(msg, ms = 3000) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(el.t); el.t = setTimeout(() => el.classList.remove('show'), ms); }
-// Offline: once the service worker runs, quietly store the three cities and every photo (about 70 MB), a few files at a time, and drop data from older versions
+// Offline: once the service worker runs, quietly store this city and the photos of its trees (London about 50 MB), a few files at a time, and drop data from older versions
 async function cacheForOffline() {
   if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
   await navigator.serviceWorker.register('sw.js');
@@ -926,8 +931,8 @@ async function cacheForOffline() {
   const c = await caches.open('treemap-1');
   const core = ['icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest', 'lib/leaflet/leaflet.min.js', 'lib/leaflet/leaflet.min.css',
     'lib/leaflet/images/marker-icon.png', 'lib/leaflet/images/marker-icon-2x.png', 'lib/leaflet/images/marker-shadow.png', 'lib/leaflet/images/layers.png', 'lib/leaflet/images/layers-2x.png',
-    ...['basemap.js', 'trees.js', 'basemap_bcn.js', 'trees_bcn.js', 'basemap_nice.js', 'trees_nice.js', 'photos.js', 'recipes.js'].map(f => f + V)];
-  const pics = [...new Set(Object.values(PHOTOS).flatMap(p => Object.values(p).map(x => x.src)))];
+    ...[`basemap${SFX}.js`, `trees${SFX}.js`, 'photos.js', 'recipes.js'].map(f => f + V)];
+  const here = new Set(TREES.map(t => group(t).trim())), pics = [...new Set(Object.entries(PHOTOS).filter(([g]) => here.has(g)).flatMap(([, p]) => Object.values(p).map(x => x.src)))];
   const urls = [...core, ...pics], have = new Set((await c.keys()).map(r => r.url)), abs = u => new URL(u, location.href).href;
   (await c.keys()).filter(r => /\?v=/.test(r.url) && !r.url.endsWith(V)).forEach(r => c.delete(r));
   const todo = urls.filter(u => !have.has(abs(u)));
